@@ -1,0 +1,21 @@
+Act as a healthcare operations and conversational AI workflow designer. Create a structured, decision-tree style call routing guide detailing how an AI voice agent will triage and route incoming phone calls for Pivot Point Orthopedics.
+
+Base the routing logic on standard orthopedic clinic operations (and any clinic details already in this document or referenced via @[File Name]). Organize the response using clear indentation, conditional branches (IF / THEN), and bolded routing destinations so it reads cleanly in a Google Doc.
+
+Structure the output into the following sections:
+
+1. Greeting & Initial Intent Capture
+   - Define the opening prompt, HIPAA/identity verification (name, date of birth), and primary intent classification.
+
+2. Decision-Tree Call Routing Logic
+   - Map out branching paths (IF caller states X -> Ask/Verify Y -> Route to Z) covering:
+     * Acute/Urgent Clinical Triage (e.g., severe post-op complications, signs of infection, uncontrolled pain, compartment syndrome red flags -> immediate warm transfer to Triage Nurse / On-Call Provider or 911 escalation).
+     * Scheduling & Appointments (new patient consults, follow-ups, post-op checks, rescheduling/cancellations -> automated booking or Scheduling Queue).
+     * Diagnostic Imaging & Physical Therapy (X-ray/MRI orders, PT referrals, imaging results -> Imaging/Ancillary Coordinator or Nurse Line).
+     * Prescription & Refill Requests (post-op pain medication vs. routine refills -> Pharmacy/Clinical Refill Queue with controlled-substance rules).
+     * Billing, Insurance & Workers' Comp (statements, prior authorizations, workers' compensation/auto injury claims -> Billing/Authorization Specialist).
+     * Medical Records, Forms & FMLA/Disability Paperwork (records requests, work/school notes, disability forms -> Medical Records/Admin Desk).
+     * General Inquiries & Fallback/Low-Confidence Intent (clinic hours, locations, directions, unrecognized requests -> FAQ response or Live Front-Desk Receptionist).
+
+3. Unaddressed Points & Out-of-Scope Gaps
+   - At the very end, include a dedicated section listing important operational, clinical, and technical edge cases that were not addressed in the call routing flow above (for example: after-hours/weekend answering service rules, non-English language/interpreter routing, dropped-call/callback protocols, provider-to-provider urgent consults, and EHR/CRM integration dependencies).
