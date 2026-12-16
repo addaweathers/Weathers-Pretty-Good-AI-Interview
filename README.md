@@ -1,4 +1,4 @@
-# Weathers-Pretty-Good-AI-Interview
+# Weathers - Pretty Good AI Interview
 Practical technical component created for Pretty Good AI interview process. Contains Python transcription script and AI agent demo.
 
 ## Interview Process Deliverables — Pivot Point Orthopedics
@@ -14,6 +14,10 @@ This repository contains the technical deliverables created as part of the inter
 2. **Python Phone Demo (Appointment Scheduling)**
    * **Description:** An interactive Python phone demo built directly around the Pivot Point Orthopedics appointment scheduling rules and constraints extracted from the transcribed audio file.
    * **Repository Link:** [Phone Demo Link](https://github.com/addaweathers/Pivot-Point-AI-Phone-Agent-Demo)
+     
+3. **Gemini Prompt (`prompt.txt`)**
+   * **Description:** A text file containing the engineered prompt used in Gemini for Google Docs to convert the raw call transcript into a structured, decision-tree call-routing guide.
+   * **Component:** See `prompt.txt`
 
 ## 🔗 Workflow Overview
 
