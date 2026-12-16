@@ -13,19 +13,9 @@ This repository contains the technical deliverables created as part of the inter
 
 2. **Python Phone Demo (Appointment Scheduling)**
    * **Description:** An interactive Python phone demo built directly around the Pivot Point Orthopedics appointment scheduling rules and constraints extracted from the transcribed audio file.
-   * **Repository Link:** 🚧 Coming soon.
+   * **Repository Link:** [Phone Demo Link](https://github.com/addaweathers/Pivot-Point-AI-Phone-Agent-Demo)
 
 ## 🔗 Workflow Overview
-
-```
-[Source Audio (.m4a)] 
-       │
-       ▼  (Audio Transcription Script).
-[pivot_point_transcript.txt] 
-       │
-       ▼  (Extracted Scheduling Constraints)
-[Python Phone Demo]
-```
 
 1. **Transcription:** The raw audio briefing was processed using the [Audio Transcription Script](https://github.com/addaweathers/Audio-Transcription-Script/tree/main) to generate `pivot_point_transcript.txt`.
 2. **Constraint Analysis:** Business logic, patient routing rules, and appointment scheduling constraints for Pivot Point Orthopedics were identified from the transcript.
@@ -34,4 +24,4 @@ This repository contains the technical deliverables created as part of the inter
 ## 🚀 Getting Started
 
 * To review or run the audio transcription tool, visit the [Audio Transcription Script repository](https://github.com/addaweathers/Audio-Transcription-Script/tree/main) and follow its setup instructions.
-* 🚧 Phone Demo coming soon.
+* To review or try the phone demo, visit the [Phone Demo Link](https://github.com/addaweathers/Pivot-Point-AI-Phone-Agent-Demo) and follow those setup instructions.
